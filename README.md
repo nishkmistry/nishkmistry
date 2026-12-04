@@ -10,6 +10,7 @@
   <a href="https://nishkmistry.github.io" target="_blank"><img src="https://img.shields.io/badge/Portfolio-nishkmistry.github.io-blue?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://linkedin.com/in/nishk-mistry" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Nishk_Mistry-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/nishkmistry"><img src="https://img.shields.io/badge/GitHub-nishkmistry-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/nishkmistry/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-nishkmistry-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 </p>
 
 ---
@@ -69,10 +70,16 @@ Undergraduate Computer Science & Engineering Student at **VIT Chennai**. Passion
   <img src="https://img.shields.io/badge/Contributions-Active-brightgreen?style=for-the-badge&logo=github" />
 </p>
 
-![GitHub contribution grid snake](https://raw.githubusercontent.com/nishkmistry/nishkmistry/output/github-contribution-grid-snake-dark.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nishkmistry/nishkmistry/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution grid snake" />
+</p>
 
 ---
 
-### 🔥 Leetcode activity
+### 🔥 LeetCode Activity
 
-[![nishkmistry's LeetCode Stats](https://leetcode-stats.vercel.app/api?username=nishkmistry&theme=Dark)](https://leetcode.com/u/nishkmistry/)
+<p align="center">
+  <a href="https://leetcode.com/u/nishkmistry/" target="_blank">
+    <img src="https://leetcode-stats.vercel.app/api?username=nishkmistry&theme=Dark" alt="nishkmistry's LeetCode Stats" />
+  </a>
+</p>
