@@ -68,3 +68,11 @@ Undergraduate Computer Science & Engineering Student at **VIT Chennai**. Passion
   <img src="https://img.shields.io/github/stars/nishkmistry?style=for-the-badge&color=yellow&logo=github" />
   <img src="https://img.shields.io/badge/Contributions-Active-brightgreen?style=for-the-badge&logo=github" />
 </p>
+
+![GitHub contribution grid snake](https://raw.githubusercontent.com/nishkmistry/nishkmistry/output/github-contribution-grid-snake-dark.svg)
+
+---
+
+### 🔥 Leetcode activity
+
+[![nishkmistry's LeetCode Stats](https://leetcode-stats.vercel.app/api?username=nishkmistry&theme=Dark)](https://leetcode.com/u/nishkmistry/)
