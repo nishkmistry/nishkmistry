@@ -1,4 +1,4 @@
-# Hi, I'm Nishk Mistry 👋 
+# Hi, I am Nishk Mistry!
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com">
@@ -15,19 +15,19 @@
 
 ---
 
-### 🚀 About Me
+### About Me
 
 Undergraduate Computer Science & Engineering Student at **VIT Chennai**. Passionate about medical image processing, computer vision, data analytics, and embedded edge computing.
 
-* 🔭 **Currently Working On:** Multi-modal 3D brain tumor MRI segmentation pipelines and edge computing solutions.
-* ⚡ **Core Focus:** Building high-performance algorithms in **C++**, Machine Learning pipelines in **Python**, and dynamic full-stack web applications.
-* 🎯 **Open Source:** Active contributor to developer platforms, UI frameworks, and open-source chess ecosystem projects.
+* **Currently Studying:** Cryptography and Network Security, Information Security, Compiler Design, Artificial Intelligence, Big Data Analytics, NoSQL Databases
+* **Core Focus:** Building high-performance algorithms in **C++**, Machine Learning pipelines in **Python**, and dynamic full-stack web applications.
+* **Open Source:** Active contributor to developer platforms, UI frameworks, and open-source chess ecosystem projects.
 
 ---
 
-### 🛠️ Tech Stack & Skills
+### Tech Stack & Skills
 
-<p align="left">
+<p align="center">
   <!-- Languages -->
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
@@ -52,17 +52,17 @@ Undergraduate Computer Science & Engineering Student at **VIT Chennai**. Passion
 
 ---
 
-### 🔥 Featured Repositories & Highlights
+### Featured Repositories & Highlights
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **[Tech Public Opinion Tracker](https://github.com/nishkmistry/Tech-Public-Opinion-Tracker)** | NLP pipeline extracting tech insights from Reddit via RoBERTa, LDA topic modeling, and virality prediction. | `Python` `RoBERTa` `Streamlit` |
 | **[EventVision](https://github.com/nishkmistry/EventVision)** | Intelligent adaptive image processing pipeline with real-time video processing. | `Python` `YOLOv8` `OpenCV` |
-| **[BMW Global Sales Data Analysis](https://github.com/nishkmistry/BMW-Global-Sales-DataAnalysis)** | Exploratory data analysis and trend modeling on global automotive sales data. | `R` `tidyverse` `ggplot2` |
+| **[Chess Match Analyser](https://github.com/nishkmistry/Chess-Match-Analyser)** | A full-stack monorepo web app built with React, Node.js/Express, PostgreSQL, and Stockfish to analyze chess matches and visualize game metrics. | `Stockfish` `Node.js` `PostgreSQL` |
 
 ---
 
-### ⚡ GitHub Overview & Stats
+### GitHub Overview & Stats
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/nishkmistry?style=for-the-badge&color=blue&logo=github" />
@@ -76,10 +76,10 @@ Undergraduate Computer Science & Engineering Student at **VIT Chennai**. Passion
 
 ---
 
-### 🔥 LeetCode Activity
+### LeetCode Activity
 
 <p align="center">
   <a href="https://leetcode.com/u/nishkmistry/" target="_blank">
-    <img src="https://leetcode-stats.vercel.app/api?username=nishkmistry&theme=Dark" alt="nishkmistry's LeetCode Stats" />
+    <img src="https://leetcard.jacoblin.cool/nishkmistry?theme=dark" alt="nishkmistry's LeetCode Stats" />
   </a>
 </p>
